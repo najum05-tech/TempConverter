@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class TempConvertor {
+public class TempConverter {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         System.out.println("Enter Temperature in Celcius= ");
